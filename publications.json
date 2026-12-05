@@ -1,0 +1,152 @@
+[
+  {
+    "id": "C14",
+    "citation": "Mohammad Saeid Anwar, Anuradha Ravi, Indrajeet Ghosh, Gaurav Shinde, Carl Busart, and Nirmalya Roy.\u201d COHORT: Hybrid RL for Collaborative Large DNN Inference on Multi-Robot Systems Under Real-Time Constraints,\u201d 2026 IEEE 27th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM), Bologna, Italy, 2026, pp. 153-162, doi: 10.1109/WoWMoM69805.2026.00029.",
+    "year": 2026
+  },
+  {
+    "id": "J5",
+    "citation": "Indrajeet Ghosh, Mohammad Saeid Anwar, Kasthuri Jayarajah, and Nirmalya Roy. \u201cEfficient Personalized Image Memorability via Gaze-Guided Semantic Cloning Distillation.\u201d Knowledge and Information Systems, 68, no. 1 (2026): 216.[Invited Paper].",
+    "year": 2026
+  },
+  {
+    "id": "C13",
+    "citation": "Emon Dey, Anuradha Ravi, Gaurav Shinde, Garvit Chugh, Indrajeet Ghosh, Archan Misra, and Nirmalya Roy. \u201cFed-CASQ: Enhancing Class-Wise Accuracy in Pervasive Federated Learning with Class-Aware Scaling and Quantization.\u201d  In 2026 IEEE International Conference on Pervasive Computing and Communications (PerCom), pp. 1\u201311. IEEE, 2026.",
+    "year": 2026
+  },
+  {
+    "id": "C12",
+    "citation": "Garvit Chugh, Indrajeet Ghosh, Nirmalya Roy, Sandip Chakraborty, and Suchetana Chakraborty. \u201cMorsEar: Toward Generalizable Low-Resource Covert Messaging via Earable-Based Inertial Sensing.\u201d  In Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, pp. 1\u201319, 2026.[Best Paper Honorable Mention Award].",
+    "year": 2026
+  },
+  {
+    "id": "J4",
+    "citation": "Indrajeet Ghosh, Avijoy Chakma, Mohammad Saeid Anwar, Sreenivasan Ramasamy Ramamurthy, and Nirmalya Roy. \u201cSkillNet: Human Actions Assessment via Human-AI Collaboration.\u201d ACM Transactions on Multimedia Computing, Communications and Applications, 2026.",
+    "year": 2026
+  },
+  {
+    "id": "J6",
+    "citation": "Indrajeet Ghosh, Garvit Chugh, Abu Zaher Md. Faridee, and Nirmalya Roy, \u201cUnsupervised Cross-Domain Adaptation for Wearable-Based Human Activity Recognition,\u201d,Knowledge and Information Systems, 2026.",
+    "year": 2026
+  },
+  {
+    "id": "B1",
+    "citation": "Indrajeet Ghosh and Nirmalya Roy, \u201cTowards Human\u2013AI Collaboration in Sports Analytics: An IoT-Driven Approach,\u201d in Handbook of AI-Driven Sports Analytics: Models, Methodologies, and Applications in Modern Sports, Springer Nature, 2026.[Invited Paper]",
+    "year": 2026
+  },
+  {
+    "id": "C15",
+    "citation": "Zhiyuan Wang, Subigya Nepal, Ariful Islam, Indrajeet Ghosh, Xinyu Chen, Katharine E. Daniel, Philip Chow, and Laura E. Barnes. \u201cPULSE: Agentic Investigation with Passive Sensing for Proactive Intervention in Cancer Survivorship\u201d,Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), 2026.",
+    "year": 2026
+  },
+  {
+    "id": "J7",
+    "citation": "Garvit Chugh, Indrajeet Ghosh, Sandip Chakraborty, and Suchetana Chakraborty. \u201cAn Evaluation of Earable-Based Inertial Sensing for Understanding Eating Behaviour\u201d,Elsevier Pervasive and Mobile Computing (PMC), 2026 [Invited Paper].",
+    "year": 2026
+  },
+  {
+    "id": "J8",
+    "citation": "Mohammad Saeid Anwar, Anuradha Ravi, Emon Dey, Indrajeet Ghosh, Masud Ahmed, and Nirmalya Roy. \u201cMobHeteroCAS: Mobility-Aware DNN Task Scheduling in Heterogeneous Collaborative Autonomous Systems\u201d,ACM Transactions on Autonomous and Adaptive Systems (TAAS), 2026.",
+    "year": 2026
+  },
+  {
+    "id": "C11",
+    "citation": "Indrajeet Ghosh, Mohammad Saeid Anwar, Kasthuri Jayarajah, and Nirmalya Roy. \u201cImitation-Inspired Semantic-Guided Distillation for User-Conditioned Memorability Prediction.\u201d  In 2025 IEEE International Conference on Data Mining (ICDM), pp. 277\u2013286. IEEE, 2025 (13.5%of 785).[Best of ICDM 2025].",
+    "year": 2025
+  },
+  {
+    "id": "C10",
+    "citation": "Indrajeet Ghosh, Garvit Chugh, Abu Zaher Md. Faridee, and Nirmalya Roy. \u201cHigh-Order Moments Conditional Domain Adaptation Networks for Wearable Human Activity Recognition.\u201d  In Proceedings of the 34th ACM International Conference on Information and Knowledge Management, pp. 718\u2013728, 2025.",
+    "year": 2025
+  },
+  {
+    "id": "C9",
+    "citation": "Indrajeet Ghosh, Kasthuri Jayarajah, Nicholas Waytowich, and Nirmalya Roy. \u201cAugmenting Personalized Memory via Practical Multimodal Wearable Sensing in Visual Search and Wayfinding Navigation.\u201d  In Proceedings of the 33rd ACM Conference on User Modeling, Adaptation and Personalization, pp. 11\u201321, 2025.",
+    "year": 2025
+  },
+  {
+    "id": "C8",
+    "citation": "Garvit Chugh, Indrajeet Ghosh, Sandip Chakraborty, and Suchetana Chakraborty. \u201cBiteSense: Earable-Based Inertial Sensing for Eating Behaviour Assessment.\u201d  In 2025 IEEE International Conference on Pervasive Computing and Communications (PerCom), pp. 110\u2013120. IEEE, 2025.",
+    "year": 2025
+  },
+  {
+    "id": "W5",
+    "citation": "Cahree Myrick, Indrajeet Ghosh, Kasthuri Jayarajah, and Nirmalya Roy. \u201cCALM: Multimodal Cognitive Load Assessment Framework via Engineered and Explainable Features.\u201d  In 2025 IEEE International Conference on Pervasive Computing and Communications Workshops and Other Affiliated Events, pp. 213\u2013218, 2025.",
+    "year": 2025
+  },
+  {
+    "id": "C7",
+    "citation": "Mohammad Saeid Anwar, Anuradha Ravi, Emon Dey, Gaurav Shinde, Indrajeet Ghosh, Jade Freeman, Carl Busart, Andr\u00e9 Harrison, and Nirmalya Roy. \u201cCoOpTex: Multimodal Cooperative Perception and Task Execution in Time-Critical Distributed Autonomous Systems.\u201d  In 2025 21st International Conference on Distributed Computing in Smart Systems and the Internet of Things, pp. 195\u2013202. IEEE, 2025.",
+    "year": 2025
+  },
+  {
+    "id": "C5",
+    "citation": "Indrajeet Ghosh, Kasthuri Jayarajah, Nicholas Waytowich, and Nirmalya Roy. \u201cEEGAmp+: Investigating the Efficacy of Functional Connectivity for Detecting Events in Low-Resolution EEG.\u201d MobiQuitous, Oslo, Norway, November 2024.",
+    "year": 2024
+  },
+  {
+    "id": "C6",
+    "citation": "Indrajeet Ghosh, Garvit Chugh, Kasthuri Jayarajah, and Nirmalya Roy. \u201c\u03b2-Decode: Attention-Based Decoding of Temporal Artifacts via an Unsupervised \u03b2-Variational Autoencoder.\u201d  In Proceedings of the 8th International Conference on Data Science and Management of Data, pp. 142\u2013151. ACM, 2024.[Best Reviewed Paper, Research Track].",
+    "year": 2024
+  },
+  {
+    "id": "C4",
+    "citation": "Indrajeet Ghosh, Garvit Chugh, Abu Zaher Md. Faridee, and Nirmalya Roy. \u201cUnsupervised Domain Adaptation for Action Recognition via Self-Ensembling and Conditional Embedding Alignment.\u201d  In Proceedings of the 24th IEEE International Conference on Data Mining, pp. 699\u2013704. IEEE, 2024.",
+    "year": 2024
+  },
+  {
+    "id": "W4",
+    "citation": "Indrajeet Ghosh, Adam Goldstein, Avijoy Chakma, Jade Freeman, Timothy Gregory, Niranjan Suri, Sreenivasan Ramasamy Ramamurthy, and Nirmalya Roy. \u201cHeteroSys: Heterogeneous and Collaborative Sensing in the Wild.\u201d  In Proceedings of the 9th IEEE International Workshop on Sensors and Smart Cities, Nashville, Tennessee, June 2023.",
+    "year": 2023
+  },
+  {
+    "id": "W3",
+    "citation": "Fatimah M. Alqurmti, Naima Khan, Indrajeet Ghosh, and Ahana Roy. \u201cBeautyNet: A Makeup Activity Recognition Framework Using a Wrist-Worn Sensor.\u201d  In Proceedings of the 9th IEEE International Workshop on Sensors and Smart Cities, Nashville, Tennessee, June 2023.",
+    "year": 2023
+  },
+  {
+    "id": "C3",
+    "citation": "Mohammad Saeid Anwar, Emon Dey, Maloy Kumar Devnath, Indrajeet Ghosh, Naima Khan, Jade Freeman, Timothy Gregory, Niranjan Suri, Kasthuri Jayarajah, Sreenivasan Ramasamy Ramamurthy, and Nirmalya Roy. \u201cHeteroEdge: Addressing Asymmetry in Heterogeneous Collaborative Autonomous Systems.\u201d  In IEEE MASS, 2023.",
+    "year": 2023
+  },
+  {
+    "id": "P1",
+    "citation": "Avijoy Chakma, Abu Zaher Md. Faridee, Indrajeet Ghosh, and Nirmalya Roy. \u201cDomain Adaptation for Inertial Measurement Unit-Based Human Activity Recognition: A Survey.\u201d arXiv preprint arXiv:2304.06489, 2023.",
+    "year": 2023
+  },
+  {
+    "id": "J3",
+    "citation": "Indrajeet Ghosh, Sreenivasan Ramasamy Ramamurthy, Avijoy Chakma, and Nirmalya Roy. \u201cDeCoach: Deep Learning-Based Coaching for Badminton Player Assessment.\u201d Pervasive and Mobile Computing, 2022.",
+    "year": 2022
+  },
+  {
+    "id": "J2",
+    "citation": "Indrajeet Ghosh, Sreenivasan Ramasamy Ramamurthy, Avijoy Chakma, and Nirmalya Roy. \u201cSports Analytics Review: AI Applications, Emerging Technologies, and Algorithmic Perspectives.\u201d  Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery, 2022.",
+    "year": 2022
+  },
+  {
+    "id": "J1",
+    "citation": "Sreenivasan Ramasamy Ramamurthy, Indrajeet Ghosh, Aryya Gangopadhyay, Elizabeth Galik, and Nirmalya Roy. \u201cStar-Lite: A Lightweight Scalable Self-Taught Learning Framework for Older Adults\u2019 Activity Recognition.\u201d Pervasive and Mobile Computing, 2022 [Invited Paper].",
+    "year": 2022
+  },
+  {
+    "id": "C2",
+    "citation": "Indrajeet Ghosh, Avijoy Chakma, Sreenivasan Ramasamy Ramamurthy, Nirmalya Roy, and Nicholas Waytowich. \u201cPerMTL: A Multi-Task Learning Framework for Skilled Human Performance Assessment.\u201d  In IEEE International Conference on Machine Learning and Applications, 2022.",
+    "year": 2022
+  },
+  {
+    "id": "W2",
+    "citation": "Indrajeet Ghosh, Matthew Ivler, Sreenivasan Ramasamy Ramamurthy, and Nirmalya Roy. \u201cSpecTextor: End-to-End Attention-Based Mechanism for Dense Text Generation in Sports Journalism.\u201d  In Proceedings of the IEEE International Conference on Smart Computing, pp. 362\u2013367, 2022.",
+    "year": 2022
+  },
+  {
+    "id": "C1",
+    "citation": "Sreenivasan Ramasamy Ramamurthy, Indrajeet Ghosh, Aryya Gangopadhyay, Elizabeth Galik, and Nirmalya Roy. \u201cSTAR: A Scalable Self-Taught Learning Framework for Older Adults\u2019 Activity Recognition.\u201d  In Proceedings of the 7th IEEE International Conference on Smart Computing, Irvine, California, August 2021.",
+    "year": 2021
+  },
+  {
+    "id": "W1",
+    "citation": "Indrajeet Ghosh, Sreenivasan Ramasamy Ramamurthy, and Nirmalya Roy. \u201cStanceScorer: A Data-Driven Approach to Score Badminton Players.\u201d  In IEEE International Conference on Pervasive Computing and Communications Workshops, 2020.",
+    "year": 2020
+  }
+]
